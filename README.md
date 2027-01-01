@@ -2,6 +2,8 @@
 
 Adds SnapTap, a custom display name and a few other features to the official V1.14 firmware of the Lofree Flow Lite 2. Everything runs in one HTML page, with nothing to install.
 
+**[Open the patch page](https://cuxx.github.io/lofree-flow-lite-2-patcher/Lofree-Patch.html)** (Chrome or Edge on a PC)
+
 > [!WARNING]
 > Only for the **84-key model with US layout (OE932-EN)**. Other layouts and the 100-key model use different firmware.
 > This project is unofficial and not affiliated with Lofree. Flashing is at your own risk and may void your warranty.
@@ -20,7 +22,7 @@ Adds SnapTap, a custom display name and a few other features to the official V1.
 
 You need Chrome or Edge on a PC and a USB cable.
 
-1. Download `Lofree-Patch.html` and open it.
+1. Open the [patch page](https://cuxx.github.io/lofree-flow-lite-2-patcher/Lofree-Patch.html). You can also download `Lofree-Patch.html` and open it from your PC.
 2. Download the official V1.14 firmware from Lofree: [keyboard_encrypt.bin](https://lofree.tech/flowlite2/firmware/OE932-EN/keyboard_encrypt.bin). Select it on the page.
 3. Choose the maximum brightness. Turn on **Reset settings** only if you want to start from factory settings.
 4. Connect the keyboard by cable, set its switch to wired and close other Lofree pages.
