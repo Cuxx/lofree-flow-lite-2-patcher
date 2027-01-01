@@ -59,3 +59,7 @@ Tested on one real keyboard:
 The page contains only our own changes, not Lofree's firmware. It applies them to the file you downloaded and verifies the result before flashing. Your file is processed locally and not uploaded.
 
 File format, update protocol, memory map and porting notes are in [KNOWLEDGE.md](KNOWLEDGE.md).
+
+## License
+
+[MIT](LICENSE). This covers the work in this repository only. The original firmware belongs to Lofree and is not included.
