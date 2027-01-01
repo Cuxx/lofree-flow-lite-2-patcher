@@ -117,7 +117,7 @@ The range `0xed0..0xf8f` is never used by V1.12 or V1.14. We keep our own state 
 
 The updater clears bit 3 of the analog register `0x3c`. On the next start the firmware sees this and erases the settings. Changing one instruction at `0x20007e28`, so that it stores 0 instead of the flag, keeps them [device]. A reset by the user still works [emulator].
 
-The **Reset settings** option of the patch page leaves this instruction original. The first start after flashing then resets the settings once and sets bit 3 again, so later starts keep everything [emulator].
+The **Reset settings** option of the patch page leaves this instruction original. The first start after flashing then resets the settings once and sets bit 3 again, so later starts keep everything [device].
 
 ### Settings over HID
 

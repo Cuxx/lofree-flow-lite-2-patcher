@@ -50,9 +50,7 @@ Some games ban SnapTap, for example Counter-Strike 2. Turn it off with Fn+F4 bef
 Tested on one real keyboard:
 
 - both versions, with brightness up to 75 and up to 50
-- this patch page
-
-The **Reset settings** option has only been tested in an emulator so far.
+- this patch page, including the **Reset settings** option
 
 ## How it works
 
