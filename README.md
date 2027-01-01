@@ -13,7 +13,7 @@ Adds SnapTap, a custom display name and a few other features to the official V1.
 - **SnapTap** for A+D and W+S: the key pressed last wins. Toggle with Fn+F4
 - **Custom name** on the display, up to 12 characters
 - **Battery percentage** on the display. Holding Fn also shows Win/Mac and the current connection
-- **Fine brightness control** with Fn + knob
+- **Fine brightness control** with Fn + scroll wheel: 25 small levels from off to maximum, instead of the original 5. The display shows the percentage while you turn
 - **Win/Mac is remembered** separately for each connection
 - **Settings survive flashing**, with an optional reset to factory settings
 - **Choice of maximum brightness:** 75 as in V1.12, or 50 as in Lofree's V1.14
